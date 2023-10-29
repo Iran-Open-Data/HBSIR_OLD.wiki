@@ -11,7 +11,8 @@ Name of the table the record comes from.
 **Code:**  
 Commodity code based on COICOP classification system.
 
-Provision_Method: Indicates how the item was obtained. The options are:
+**Provision_Method:**  
+Indicates how the item was obtained. The options are:
 
 - Purchase
 - Home_Production
