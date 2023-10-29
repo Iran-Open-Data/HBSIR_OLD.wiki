@@ -4,7 +4,7 @@
 - house specifications
 
 **Expenditures**
-- food
+- [food](https://github.com/Iran-Open-Data/HBSIR/wiki/food)
 - tobacco
 - cloth
 - home
