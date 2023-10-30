@@ -34,4 +34,36 @@
 - non agricultural self employed income
 - old other income
 
+## Availability
+
+| Table                                 | 1363 | 1366 | 1369 | 1375 | 1378 | 1383 | 1387 | 1390 |
+| ------------------------------------- | ---- | ---- | ---- | ---- | ---- | ---- | ---- | ---- |
+| household_information                 | ❌  | ❌   | ❌   | ❌  | ❌  | ❌   | ✅  | ✅   |
+| members_properties                    | ✅  | ✅   | ✅   | ✅  | ✅  | ✅   | ✅  | ✅   |
+| house_specifications                  | ✅  | ✅   | ✅   | ✅  | ✅  | ✅   | ✅  | ✅   |
+| food                                  | ✅  | ✅   | ✅   | ✅  | ✅  | ✅   | ✅  | ✅   |
+| tobacco                               | ❌  | ❌   | ❌   | ❌  | ❌  | ✅   | ✅  | ✅   |
+| cloth                                 | ✅  | ✅   | ✅   | ✅  | ✅  | ✅   | ✅  | ✅   |
+| home                                  | ✅  | ✅   | ✅   | ✅  | ✅  | ✅   | ✅  | ✅   |
+| furniture                             | ✅  | ✅   | ✅   | ✅  | ✅  | ✅   | ✅  | ✅   |
+| medical                               | ✅  | ✅   | ✅   | ✅  | ✅  | ✅   | ✅  | ✅   |
+| transportation                        | ✅  | ✅   | ✅   | ✅  | ✅  | ✅   | ✅  | ✅   |
+| communication                         | ❌  | ❌   | ❌   | ❌  | ❌  | ✅   | ✅  | ✅   |
+| entertainment                         | ✅  | ✅   | ✅   | ✅  | ✅  | ✅   | ✅  | ✅   |
+| education                             | ❌  | ❌   | ❌   | ❌  | ❌  | ✅   | ✅  | ✅   |
+| hotel                                 | ❌  | ❌   | ❌   | ❌  | ❌  | ✅   | ✅  | ✅   |
+| other                                 | ✅  | ✅   | ✅   | ✅  | ✅  | ✅   | ✅  | ✅   |
+| durable                               | ✅  | ✅   | ✅   | ✅  | ✅  | ✅   | ✅  | ✅   |
+| investment                            | ❌  | ✅   | ✅   | ❌  | ✅  | ✅   | ✅  | ✅   |
+| employment_income                     | ❌  | ❌   | ✅   | ✅  | ✅  | ✅   | ✅  | ✅   |
+| self_employed_income                  | ❌  | ❌   | ✅   | ✅  | ✅  | ✅   | ✅  | ✅   |
+| other_income                          | ❌  | ❌   | ✅   | ✅  | ✅  | ✅   | ✅  | ✅   |
+| subsidy                               | ❌  | ❌   | ❌   | ❌  | ❌  | ❌   | ❌  | ✅   |
+| public_employment_income              | ✅  | ✅   | ❌   | ❌  | ❌  | ❌   | ❌  | ❌   |
+| private_employment_income             | ✅  | ✅   | ❌   | ❌  | ❌  | ❌   | ❌  | ❌   |
+| agricultural_self_employed_income     | ✅  | ✅   | ❌   | ❌  | ❌  | ❌   | ❌  | ❌   |
+| non_agricultural_self_employed_income | ✅  | ✅   | ❌   | ❌  | ❌  | ❌   | ❌  | ❌   |
+| old_other_income                      | ✅  | ✅   | ❌   | ❌  | ❌  | ❌   | ❌  | ❌   |
+
+
 # Standard Tables
