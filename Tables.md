@@ -70,3 +70,24 @@
 
 
 # Standard Tables
+
+**General**
+- Weights
+- Number_of_Members
+- Equivalence_Scale
+
+**Expenditures**
+- Original_Expenditures
+- Expenditures
+- Total_Expenditure
+- Original_Outlays
+- Outlays
+- Total_Outlays
+
+**Incomes**
+- NonCash_Incomes
+- Cash_Incomes
+- Income_Breakdown
+- Total_Income
+- Members_Income_Breakdown
+- Members_Total_Income
